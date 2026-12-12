@@ -1,5 +1,5 @@
 {
-    "date": 1796948657,
+    "date": 1797035032,
     "libraries": {
         "7bitconf": {
             "cmake_file_name": "7bitConf",
@@ -15721,9 +15721,7 @@
             ],
             "v2": true,
             "versions": [
-                "1.33.0",
-                "1.31.2",
-                "1.29.3"
+                "1.34.1"
             ]
         },
         "mpir": {
