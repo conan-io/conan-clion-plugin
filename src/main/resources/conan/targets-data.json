@@ -1,5 +1,5 @@
 {
-    "date": 1797207986,
+    "date": 1797294290,
     "libraries": {
         "7bitconf": {
             "cmake_file_name": "7bitConf",
@@ -563,6 +563,7 @@
             ],
             "v2": true,
             "versions": [
+                "7.4.3",
                 "7.4.2",
                 "7.0.1",
                 "6.21.4",
@@ -1317,6 +1318,7 @@
             ],
             "v2": true,
             "versions": [
+                "5.6.2",
                 "5.6.1",
                 "5.5.3",
                 "5.5.2",
@@ -7401,7 +7403,7 @@
             ],
             "v2": true,
             "versions": [
-                "3.13.0"
+                "3.13.3"
             ]
         },
         "gdbm": {
@@ -9735,6 +9737,18 @@
                 "v2021.10.0"
             ]
         },
+        "jhtrace-uni-algo": {
+            "cmake_file_name": "uni-algo",
+            "cmake_target_name": "uni-algo::uni-algo",
+            "description": "Unicode Algorithms Implementation for C/C++ (maintained fork of uni-algo)",
+            "license": [
+                "(Unlicense OR MIT) AND Unicode-3.0"
+            ],
+            "v2": true,
+            "versions": [
+                "1.7.0"
+            ]
+        },
         "jinja2cpp": {
             "cmake_file_name": "jinja2cpp",
             "cmake_target_name": "jinja2cpp",
@@ -10531,7 +10545,7 @@
             ],
             "v2": true,
             "versions": [
-                "1.28.2"
+                "1.36.0"
             ]
         },
         "leveldb": {
@@ -10992,6 +11006,7 @@
             ],
             "v2": true,
             "versions": [
+                "8.24.0",
                 "8.23.0"
             ]
         },
@@ -17972,8 +17987,7 @@
             ],
             "v2": true,
             "versions": [
-                "2026.3.1",
-                "2025.4.0"
+                "2026.3.1"
             ]
         },
         "openvr": {
@@ -24711,6 +24725,7 @@
             ],
             "v2": true,
             "versions": [
+                "5.0.1",
                 "5.0.0",
                 "4.2.1",
                 "4.0.5",
