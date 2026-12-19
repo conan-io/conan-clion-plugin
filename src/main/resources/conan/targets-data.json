@@ -1,5 +1,5 @@
 {
-    "date": 1797553132,
+    "date": 1797639476,
     "libraries": {
         "7bitconf": {
             "cmake_file_name": "7bitConf",
@@ -4233,16 +4233,6 @@
             "v2": true,
             "versions": [
                 "0.2.2"
-            ]
-        },
-        "crow": {
-            "description": "Crow is C++ microframework for web. (inspired by Python Flask)",
-            "license": [
-                "BSD-3-Clause"
-            ],
-            "v2": false,
-            "versions": [
-                "0.1"
             ]
         },
         "crowcpp-crow": {
