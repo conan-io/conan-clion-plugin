@@ -1,5 +1,5 @@
 {
-    "date": 1797898774,
+    "date": 1797985146,
     "libraries": {
         "7bitconf": {
             "cmake_file_name": "7bitConf",
@@ -1820,9 +1820,6 @@
                 "chrono": {
                     "cmake_target_name": "Boost::chrono"
                 },
-                "container": {
-                    "cmake_target_name": "Boost::container"
-                },
                 "context": {
                     "cmake_target_name": "Boost::context"
                 },
@@ -1931,6 +1928,9 @@
                 "stacktrace_basic": {
                     "cmake_target_name": "Boost::stacktrace_basic"
                 },
+                "stacktrace_dump": {
+                    "cmake_target_name": "Boost::stacktrace_dump"
+                },
                 "stacktrace_from_exception": {
                     "cmake_target_name": "Boost::stacktrace_from_exception"
                 },
@@ -1971,6 +1971,8 @@
             ],
             "v2": true,
             "versions": [
+                "1.93.0",
+                "1.92.0",
                 "1.91.0",
                 "1.90.0",
                 "1.89.0",
@@ -2484,6 +2486,7 @@
             ],
             "v2": true,
             "versions": [
+                "5.0.9",
                 "5.0.6"
             ]
         },
@@ -6688,6 +6691,7 @@
             ],
             "v2": true,
             "versions": [
+                "4.2.0",
                 "4.1.6",
                 "4.1.5",
                 "4.1.4",
@@ -8004,7 +8008,7 @@
             ],
             "v2": true,
             "versions": [
-                "10.0.0",
+                "10.0.1",
                 "3.5.1"
             ]
         },
@@ -13138,6 +13142,7 @@
             ],
             "v2": true,
             "versions": [
+                "337",
                 "333",
                 "332",
                 "330",
@@ -23327,12 +23332,13 @@
             ]
         },
         "thorvg": {
-            "description": "ThorVG is a platform-independent portable library that allows for drawing vector-based scenes and animations.",
+            "description": "A production-ready C++ vector graphics engine supporting SVG and Lottie formats, featuring advanced rendering backends such as WebGPU for high-performance graphics.",
             "license": [
                 "MIT"
             ],
             "v2": true,
             "versions": [
+                "1.1.4",
                 "0.15.16"
             ]
         },
@@ -24016,6 +24022,7 @@
             ],
             "v2": true,
             "versions": [
+                "0.27.3",
                 "0.26.9",
                 "0.25.9",
                 "0.24.4",
@@ -26274,7 +26281,7 @@
             ],
             "v2": true,
             "versions": [
-                "0.23.92"
+                "0.23.95"
             ]
         },
         "zeromq": {
